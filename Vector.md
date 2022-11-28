@@ -8,7 +8,7 @@ A `Vector` is simply 3 values:
 
 These values come with many effects and they allow you to do lots of things.
 ### The Vector Object
-It contains math operations
+## It contains math operations
 - add
 > Adds a vector to the selected vector
 - subtract
@@ -20,7 +20,7 @@ It contains math operations
 - cross
 > Returns the cross product of 2 vectors
 
-It contains some complex operations
+## It contains some complex operations
 - normalize
 > Sets the vector components to their unit equivalents
 - setMag
@@ -32,7 +32,7 @@ It contains some complex operations
 - getNegative
 > Returns a negated clone of the vector
 
-It contains some generators
+## It contains some generators
 - rand
 > Generates a positive vector withing a given value
 - randSigned
